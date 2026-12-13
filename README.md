@@ -71,12 +71,12 @@ The complete ESP32 Arduino sketch is located in the **[`Soil Moisture Monitor`](
 
 ## Project showcase
 
-Working Prototype
+### Working Prototype
 
 https://github.com/user-attachments/assets/b7c3eb39-462a-4f93-a159-725ff297246b
 
 
-The setup
+### The setup
 
 <img width="693" height="1232" alt="soil moisture setup" src="https://github.com/user-attachments/assets/5656f64d-846f-42c9-879d-3319158c2d70" />
 <img width="1135" height="935" alt="soil moisture hardware" src="https://github.com/user-attachments/assets/f3d3f76b-2984-44eb-865e-eb0a7ba3d71d" />
